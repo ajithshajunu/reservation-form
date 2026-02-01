@@ -1,0 +1,76 @@
+/* Table container */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  margin-top: 20px;
+}
+
+/* Table header */
+thead th {
+  background-color: #4CAF50; /* green header */
+  color: white;
+  text-align: left;
+  padding: 12px;
+}
+
+/* Table body cells */
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Hover effect on rows */
+tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Buttons */
+button {
+  padding: 6px 12px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Edit button */
+button:nth-child(1) {
+  background-color: #2196F3; /* blue */
+  color: white;
+}
+
+/* Delete button */
+button:nth-child(2) {
+  background-color: #f44336; /* red */
+  color: white;
+}
+
+/* Responsive: wrap table horizontally on small screens */
+@media screen and (max-width: 600px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  thead tr {
+    display: none;
+  }
+
+  tbody tr {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    padding: 10px;
+  }
+
+  tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+  }
+
+  tbody td::before {
+    content: attr(data-label);
+    font-weight: bold;
+  }
+}

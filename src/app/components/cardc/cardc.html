@@ -1,0 +1,11 @@
+<div class="cards-container">
+  <div *ngFor="let r of reservations; let i = index" class="card">
+    <p class="name">{{ r.name }}</p>
+    <p class="route">{{ r.from }} → {{ r.to }}</p>
+    <p class="date">{{ r.date }}</p>
+    <div class="buttons">
+      <button (click)="edit(i)">Edit</button>
+      <button (click)="delete(i)">Delete</button>
+    </div>
+  </div>
+</div>

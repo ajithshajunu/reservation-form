@@ -1,0 +1,106 @@
+/* Container for the edit form */
+.edit-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  background-color: #f8fafc; /* light background */
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.edit-container h2 {
+  text-align: center;
+  color: #0f172a;
+  margin-bottom: 25px;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+/* Form styling */
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Form groups */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #334155;
+}
+
+/* Inputs */
+.form-group input {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #38bdf8; /* highlight color */
+  box-shadow: 0 0 5px rgba(56, 189, 248, 0.3);
+}
+
+/* Validation error */
+.error {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Buttons container */
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+/* Buttons */
+.form-buttons button {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+/* Update button */
+.form-buttons button[type="submit"] {
+  background-color: #0ea5e9;
+  color: white;
+}
+
+.form-buttons button[type="submit"]:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.form-buttons button[type="submit"]:hover:not(:disabled) {
+  background-color: #0284c7;
+}
+
+/* Cancel button */
+.form-buttons button[type="button"] {
+  background-color: #e2e8f0;
+  color: #0f172a;
+}
+
+.form-buttons button[type="button"]:hover {
+  background-color: #cbd5e1;
+}

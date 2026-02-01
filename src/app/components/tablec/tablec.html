@@ -1,0 +1,23 @@
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Name</th>
+      <th>From → To</th>
+      <th>Date</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let r of reservations; let i = index">
+      <td>{{ i + 1 }}</td>
+      <td>{{ r.name }}</td>
+      <td>{{ r.from }} → {{ r.to }}</td>
+      <td>{{ r.date }}</td>
+      <td>
+        <button (click)="edit(i)">Edit</button>
+        <button (click)="delete(i)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
