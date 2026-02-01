@@ -4,11 +4,20 @@ table {
   border-collapse: collapse;
   font-family: Arial, sans-serif;
   margin-top: 20px;
+
+}
+
+tr:nth-child(odd){
+  background-color: #7dc2fa;
+}
+
+tr:nth-child(even){
+  background-color: #4bcccc;
 }
 
 /* Table header */
 thead th {
-  background-color: #4CAF50; /* green header */
+  background-color: #d1227a; /* green header */
   color: white;
   text-align: left;
   padding: 12px;
